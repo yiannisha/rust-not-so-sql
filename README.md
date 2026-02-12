@@ -70,5 +70,3 @@ Building a reasonable SQL database from scratch involves several key components 
     -   Logging and Recovery: Implement algorithms for write-ahead logging, checkpointing, and crash recovery, ensuring the ACID properties of transactions.
 
     -   Backup and Restore: Develop algorithms for creating consistent backups of the database and restoring the database to a specific point in time.
-
-Building a reasonable SQL database from scratch is a complex task that requires a deep understanding of database concepts, algorithms, and system design. The steps and algorithms outlined above provide a high-level overview of the key components and techniques involved in this process. Implementing a fully-featured SQL database would require significant time and effort, but this guide should give you a solid foundation to start building your own database system.
